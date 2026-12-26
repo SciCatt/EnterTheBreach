@@ -1,0 +1,48 @@
+name: Publish the wiki
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Link pages and build tags
+        run: |
+          npm install --no-audit --no-fund
+          node tools/prepare.mjs content build-content
+      - uses: quartz-community/action@v1
+        id: quartz
+        with:
+          quartz-version: 5.6.0
+          directory: build-content
+          upload-pages-artifact: "false"
+      - name: Ask search engines not to list the site
+        run: find "${{ steps.quartz.outputs.output }}" -name '*.html' -exec sed -i 's|<head>|<head><meta name="robots" content="noindex, nofollow">|' {} +
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: ${{ steps.quartz.outputs.output }}
+
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
