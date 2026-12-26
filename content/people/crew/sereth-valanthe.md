@@ -42,7 +42,7 @@ session: 4
 - **Eli Fennick:** she suspects his curse. "Touch the boy" is about him.
 - **Marykay Nashly:** two people who read others and don't trust what they see.
 - **The navigator:** new maps against her memory of the lost routes. *(Planned)*
-- **Edric, the lookout:** the other elf aboard, with a possible long history. *(Planned)*
+- **[[edric|Edric]], the lookout:** the other elf aboard, with a possible long history. *(Planned)*
 
 ## With the party
 

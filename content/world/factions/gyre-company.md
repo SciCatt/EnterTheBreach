@@ -1,6 +1,6 @@
 ---
 title: The Gyre Company
-aliases: [Gyre Company, Gyre Outriders, Outriders, Outrider, Gyre]
+aliases: [Gyre Company, Gyre Outriders, Outriders, Outrider, Gyre, Grand Admiral, Admiral of the Outriders]
 type: faction
 status: canon
 kind: Trading company
@@ -10,6 +10,8 @@ session: [1, 3, 4]
 
 > [!read] At a glance
 > A great trading company whose homecoming, the Return, fills Port Calder with a festival and bazaar. Most of its ships are merchant vessels on well-established routes. Its 20 Outrider companies are something else.
+
+**Scale:** almost a small floating city, with tens of thousands of people across the great fleets. The Outriders go ahead of them to find shores, make first contact and chart routes.
 
 ## Who is in charge
 

@@ -10,6 +10,10 @@ faction: [Gyre Company, Outriders]
 > [!read] At a glance
 > A docking place in the middle of the sea, ringed by breakwaters with gaps for entry. The center feels like a small city. There is none of the whimsy of the joined ships here. Central is down to business.
 
+![[central-map.webp]]
+
+*Central, labelled. One square is 50 ft.*
+
 ## What it is for
 
 - It is a meeting point for everyone, not only the 20 Outrider companies that reach it after a mission.
