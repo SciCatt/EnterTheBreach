@@ -1,0 +1,61 @@
+---
+title: The Gyre Company
+aliases: [Gyre Company, Gyre Outriders, Outriders, Outrider, Gyre]
+type: faction
+status: canon
+kind: Trading company
+faction: [Gyre Company, Outriders]
+session: [1, 3, 4]
+---
+
+> [!read] At a glance
+> A great trading company whose homecoming, the Return, fills Port Calder with a festival and bazaar. Most of its ships are merchant vessels on well-established routes. Its 20 Outrider companies are something else.
+
+## Who is in charge
+
+A chief admiral, the **Grand Admiral**, oversees everything and works in parallel with a **president and a board**.
+
+The **Outriders** are a branch under the same Grand Admiral, with a much shorter chain than the rest.
+
+| The wider Gyre | The Outriders |
+| --- | --- |
+| Grand Admiral | Grand Admiral |
+| Admiral | Admiral of the Outriders (one) |
+| Vice Admiral | — |
+| Rear Admiral | — |
+| Commodore | — |
+| Captain | Captain (20, each over one company) |
+
+## The Outriders
+
+- **What they are:** 20 companies that act as the Gyre's pseudo-military arm. They are not explicitly combatants, but because of what they do, they tend to be made up of the most powerful people.
+- **Competition:** there is a great deal of it, and the companies are loosely ranked because of it.
+  - **The Vespers:** ranked #4, and antagonistic to Drake's company.
+  - **Drake's company:** ranked #18.
+- **Where they meet:** Central, though it serves everyone and not only the Outriders.
+
+## The rules
+
+- **Non-interference:** companies must not interfere with how the local populations they find govern themselves. It is meant as an anti-colonial measure.
+- **In practice:** rules in general are held loosely. Quietly, it's "don't ask, don't tell."
+
+## The Admiral of the Outriders
+
+> [!planned] Not yet met, and not yet named
+> The Admiral was like Drake when younger and has tried to become more even-keeled with age. They believe in the ranking, work to protect the Outriders' independence, and know more about Drake than they let on. They see the good and the potential in him, but his crew is a constant thorn in that independence. It comes to a head in the penal-colony arc, when the Admiral has to explain Drake's actions to the Grand Admiral.
+
+## Ideas to confirm
+
+> [!proposed] Suggested, not settled
+> - **Three Admirals under the Grand Admiral:** Trade Fleet, Ports and Stores (Central included), and the Outriders.
+> - **Shipmaster:** runs one ship within an Outrider company.
+> - **The President's side:** money, contracts and goals. Factors such as Mercer Penn report up this line, not to the admirals.
+> - **Friction:** an Outrider captain is two steps from the Grand Admiral and a trade captain is five, so the same title doesn't mean the same standing.
+> - **Why the ranking exists:** one Admiral can't closely watch 20 captains, so the ranking does the managing.
+
+## Still to decide
+
+- What the ranking measures, what a high rank gets you, and why Drake's company is #18.
+- The Admiral of the Outriders' name, look and voice.
+- Who the other named people are at each level.
+- What happens when the Grand Admiral and the President disagree.

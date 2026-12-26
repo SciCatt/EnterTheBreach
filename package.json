@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": { "prepare-content": "node tools/prepare.mjs" },
+  "dependencies": { "yaml": "2.8.1" }
+}

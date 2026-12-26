@@ -1,0 +1,49 @@
+extends: default
+configuration:
+  pageTitle: Enter the Breach
+  baseUrl: scicatt.github.io/EnterTheBreach
+  analytics: null
+  theme:
+    typography:
+      header: Alegreya SC
+      body: Alegreya
+      code: IBM Plex Mono
+    colors:
+      lightMode:
+        light: "#f6eedb"
+        lightgray: "#dccfb0"
+        gray: "#7d6c4f"
+        darkgray: "#33291d"
+        dark: "#1f1810"
+        secondary: "#7a2318"
+        tertiary: "#1f5c63"
+        highlight: rgba(31, 92, 99, 0.09)
+        textHighlight: "#e9c46a88"
+      darkMode:
+        light: "#14191f"
+        lightgray: "#2f3944"
+        gray: "#97a1aa"
+        darkgray: "#d9d3c4"
+        dark: "#f2ead8"
+        secondary: "#e08d72"
+        tertiary: "#7dbcc0"
+        highlight: rgba(125, 188, 192, 0.12)
+        textHighlight: "#b3873f88"
+  contentIndex:
+    enableSiteMap: false
+    enableRSS: false
+plugins:
+  - source: "@quartz-community/og-image"
+    enabled: false
+  - source: "@quartz-community/latex"
+    enabled: false
+  - source: "@quartz-community/note-properties"
+    enabled: true
+    options:
+      hidePropertiesView: true
+  - source: "@quartz-community/footer"
+    enabled: true
+    options:
+      links:
+        Discord Community: null
+        GitHub: https://github.com/SciCatt/EnterTheBreach
