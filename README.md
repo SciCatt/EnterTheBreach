@@ -23,12 +23,17 @@ session: 4
 
 - The first mention of a page's title or alias in each section links to it automatically, on every page.
 - Write `[[sereth-valanthe]]` or `[[sereth-valanthe|the first mate]]` to add a link by hand.
-- Add `autolink: false` to a page whose name is also an ordinary word.
+- Add `autolink: false` to a page whose name is also an ordinary word, or `nolink: [Edric]` to stop one name linking on one page.
+- `{{list:people/crew}}` lists every page in that folder.
 - A name claimed by two pages isn't linked. The build log warns about it.
 
 ## Boxes
 
 `> [!read]` description · `> [!lore]` summary · `> [!rules]` sidebar · `> [!secret]` DM only · `> [!planned]` not yet played · `> [!proposed]` suggestion to confirm · `> [!quote]` sample line · `> [!statblock]` stats
+
+## Images
+
+Put an image in `content/assets/` and show it with `![[name.webp]]`. Files ending in `.b64.1`, `.b64.2` are parts of one image, joined when the site builds.
 
 ## Rules for this repo
 

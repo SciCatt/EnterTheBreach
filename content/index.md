@@ -4,25 +4,56 @@ type: index
 ---
 
 > [!lore] The Tessaline campaign
-> Port Calder is the maritime trade hub of the Tessaline League. About 80 years after the Breach, three strangers were caught up when a demon-backed cult attacked the Return, the Gyre Company's homecoming festival. Now they work for Captain Bastian Drake.
+> About 80 years after the Breach, three strangers were caught up when a demon-backed cult attacked the Return, the Gyre Company's homecoming festival. Now they work for Captain Bastian Drake, and the powder that made the bombs came from inside the Gyre.
 
-## People
-
-- **Player characters:** [[rae-espada|Rae Espada]]
-- **Crew:** [[bastian-drake|Captain Bastian Drake]] · [[sereth-valanthe|First Mate Sereth Valanthe]]
-
-## World
-
-- **Places:** [[central|Central]]
-- **Factions:** [[gyre-company|The Gyre Company]]
+**Pick up here:** [[prep/next-session|Next Session]] · [[sessions/session-4|Last time]]
 
 ## Sessions
 
-- [[session-4|Session 4: The Missing Barrels]]
+{{list:sessions}}
+
+## Prep
+
+{{list:prep}}
+
+## People
+
+**Player characters**
+
+{{list:people/pcs}}
+
+**Drake's crew**
+
+{{list:people/crew}}
+
+**Everyone else**
+
+{{list:people/others}}
+
+## World
+
+**Places**
+
+{{list:world/places}}
+
+**Factions**
+
+{{list:world/factions}}
+
+**Gods and powers**
+
+{{list:world/religion}}
+
+**Lore and items**
+
+{{list:world/lore}}
+{{list:world/items}}
+
+**[[world/maps|Maps]]**
 
 ## Browse by tag
 
-- [[tags/type|Type]] · [[tags/race|Race]] · [[tags/location|Location]] · [[tags/faction|Faction]] · [[tags/class|Class]] · [[tags/session|Session]] · [[tags/status|Planned or canon]]
+- [[tags/type|Type]] · [[tags/race|Race]] · [[tags/class|Class]] · [[tags/location|Location]] · [[tags/faction|Faction]] · [[tags/religion|Religion]] · [[tags/session|Session]] · [[tags/status|Planned or canon]]
 
 > [!rules] Planned or canon?
-> **Canon** has come up at the table. **Planned** has been decided or drafted, but the players haven't met it yet. A canon page can still hold planned sections, and those are marked.
+> **Canon** has come up at the table. **Planned** has been decided or drafted, but the players haven't met it yet. A canon page can still hold planned sections, and those are marked. **Proposed** is a suggestion nobody has settled.
