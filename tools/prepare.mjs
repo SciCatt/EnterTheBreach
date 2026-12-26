@@ -44,13 +44,14 @@ for (const p of pages) {
     else if (!names.has(n)) names.set(n, p.id)
   }
 }
+const find = (n) => names.get(n) ?? names.get(n.replace(/^the /, "The ")) ?? names.get(n.replace(/^The /, "the "))
 const live = [...names].filter(([, id]) => id).map(([n]) => n).sort((a, b) => b.length - a.length)
-const nameRe = live.length ? new RegExp(`(?<![\\p{L}\\p{N}_/-])(?:${live.map(esc).join("|")})(?![\\p{L}\\p{N}_-])`, "gu") : null
+const nameRe = live.length ? new RegExp(`(?<![\\p{L}\\p{N}_/-])(?:${live.map((n) => /^the /i.test(n) ? "[Tt]he " + esc(n.slice(4)) : esc(n)).join("|")})(?![\\p{L}\\p{N}_-])`, "gu") : null
 // Spans that must be left alone: code, wiki links, markdown links and images, URLs, HTML tags.
 const SKIP = /(`[^`]*`|!?\[\[[^\]]*\]\]|!?\[[^\]]*\]\([^)]*\)|https?:\/\/\S+|<[^>]+>)/g
 
 let total = 0
-function link(body, self) {
+function link(body, self, nolink = []) {
   let seen = new Set(), fence = false
   return body.split("\n").map((line) => {
     if (/^\s*(>\s*)*(```|~~~)/.test(line)) { fence = !fence; return line }
@@ -58,22 +59,40 @@ function link(body, self) {
     if (/^#{1,6}\s/.test(line)) { seen = new Set(); return line }
     if (/^\s*>\s*\[!/.test(line) || !nameRe) return line // callout titles
     const table = /^\s*\|/.test(line)
-    for (const w of line.matchAll(/\[\[([^\]|#]+)/g)) {
+    for (const w of line.matchAll(/\[\[([^\]|#\\]+)/g)) {
       const hit = pages.find((p) => p.id === w[1] || p.id.endsWith("/" + w[1]))
       if (hit) seen.add(hit.id)
     }
     return line.split(SKIP).map((part, i) => i % 2 ? part : part.replace(nameRe, (n) => {
-      const id = names.get(n)
-      if (id === self || seen.has(id)) return n
+      const id = find(n)
+      if (nolink.includes(n) || id === self || seen.has(id)) return n
       seen.add(id); total++
       return `[[${id}${table ? "\\|" : "|"}${n}]]`
     })).join("").replace(/(\]\]\**)'(?=\p{L})/gu, "$1\u2019") // keep apostrophes curly after a link
   }).join("\n")
 }
 
+// {{list:folder}} becomes links to every page in that folder, sorted by title.
+function expand(body) {
+  return body.replace(/\{\{list:([^}]+)\}\}/g, (_, dir) => pages
+    .filter((p) => path.posix.dirname(p.id) === dir && p.fm.type !== "index")
+    .sort((a, b) => String(a.fm.title).localeCompare(String(b.fm.title), "en", { numeric: true }))
+    .map((p) => `- [[${p.id}|${p.fm.title}]]`).join("\n"))
+}
+
+// ![[fleet-night.webp]] finds fleet-night in any image format. If it isn't uploaded yet, a short note shows instead.
+function images(body, file) {
+  return body.replace(/!\[\[([^\]|]+)\.(?:webp|png|jpe?g)([^\]]*)\]\]/gi, (_, stem, rest) => {
+    const hit = others.find((r) => /\.(webp|png|jpe?g)$/i.test(r) && path.parse(r).name.toLowerCase() === stem.toLowerCase())
+    if (hit) return `![[${path.basename(hit)}${rest}]]`
+    warn(file, `Image "${stem}" isn't in content/assets yet.`)
+    return "*(Map not uploaded yet.)*"
+  })
+}
+
 function infobox(fm) {
   const rows = BOX.filter((k) => fm[k] != null).map((k) => {
-    const v = list(fm[k]).map((x) => TAGGED.includes(k) ? `[[tags/${k}/${slug(x)}\\|${cap(x)}]]` : String(x)).join(", ")
+    const v = list(fm[k]).map((x) => TAGGED.includes(k) ? `[[tags/${k}/${slug(x)}\\|${cap(x)}]]` : String(x).replace(/\|/g, "\\|")).join(", ")
     const label = k === "session" ? (list(fm[k]).length > 1 ? "Sessions" : "Session") : cap(k)
     return `| **${label}** | ${v} |`
   })
@@ -105,7 +124,7 @@ for (const p of pages) {
     if (d) fm.modified = d
   } catch {}
   const isIndex = fm.type === "index"
-  const body = (isIndex ? "" : infobox(p.fm)) + columns(link(p.body, p.id))
+  const body = (isIndex ? "" : infobox(p.fm)) + columns(link(images(expand(p.body), p.file), p.id, list(p.fm.nolink)))
   const dest = path.join(out, p.rel)
   fs.mkdirSync(path.dirname(dest), { recursive: true })
   fs.writeFileSync(dest, `---\n${stringify(fm)}---\n\n${body}`)

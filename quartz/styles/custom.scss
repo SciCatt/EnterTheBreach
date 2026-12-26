@@ -51,6 +51,7 @@ article a.internal {
 }
 
 article table { font-size: 0.97em; }
+article table td { line-height: 1.35; }
 article th { border-bottom: 2px solid var(--rule); }
 article tbody tr:nth-child(odd) { background: var(--highlight); }
 
@@ -111,7 +112,7 @@ article { container-type: inline-size; }
   padding: 0 0 0 0.9rem;
   border-left: 2px solid var(--rule);
   font-style: italic;
-  .callout-title-inner p { font-size: 0.98rem; font-style: normal; }
+  .callout-title-inner, .callout-title-inner p { font-size: 0.98rem; font-style: normal; }
 }
 .callout[data-callout="rules"] { border-top: 3px solid var(--tertiary); border-bottom: 3px solid var(--tertiary); }
 .callout[data-callout="secret"] {
@@ -123,8 +124,8 @@ article { container-type: inline-size; }
   background: none;
   border: 2px dashed var(--gray);
 }
-.callout[data-callout="planned"] .callout-title-inner p::before { content: "Planned: "; color: var(--gray); }
-.callout[data-callout="proposed"] .callout-title-inner p::before { content: "Proposed: "; color: var(--gray); }
+.callout[data-callout="planned"] .callout-title-inner::before { content: "Planned: "; color: var(--gray); }
+.callout[data-callout="proposed"] .callout-title-inner::before { content: "Proposed: "; color: var(--gray); }
 .callout[data-callout="statblock"] {
   clear: both;
   background: var(--stat-bg);
@@ -133,3 +134,5 @@ article { container-type: inline-size; }
   strong { color: var(--secondary); }
   .callout-title-inner p { font-size: 1.4rem; }
 }
+
+article img { width: 100%; height: auto; border: 1px solid var(--rule); }

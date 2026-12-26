@@ -33,7 +33,10 @@ session: 4
 
 ## Images
 
-Put an image in `content/assets/` and show it with `![[name.webp]]`. Files ending in `.b64.1`, `.b64.2` are parts of one image, joined when the site builds.
+- Show an image with `![[fleet-night.webp]]`. The format doesn't matter: a `.jpg` or `.png` with the same name works too.
+- Upload images to `content/assets/` on GitHub with **Add file > Upload files**. This works from a phone browser.
+- Claude can save text to this repo but not images, so those are uploaded by hand.
+- Until an image is uploaded, its page shows a short note in its place.
 
 ## Rules for this repo
 
