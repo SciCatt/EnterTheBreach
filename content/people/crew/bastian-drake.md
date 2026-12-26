@@ -9,7 +9,7 @@ class: [Sorcerer, Rogue]
 build: Draconic Sorcerer 5 / Swashbuckler Rogue 4
 gender: Male
 faction: [Gyre Company, Outriders]
-ship: Brazen Gale
+ship: "[[drakes-fleet|Brazen Gale]]"
 session: [3, 4]
 ---
 
@@ -79,6 +79,20 @@ session: [3, 4]
 > **Signature spell.** *Ashardalon's Stride*: he weaves through a crowd, burning everyone he passes.
 > **First turn.** *Ashardalon's Stride* as a bonus action, then a rapier *Booming Blade*.
 > **Later turns.** Rapier *Booming Blade*, then Cunning Action, *Jump*, or a Quickened *Fireball* or *Lightning Bolt*.
+
+## Build notes
+
+*Draft, 2024 rules. Check against the Player's Handbook.*
+
+- **Order:** Rogue 1 first (Dex and Int saves, Expertise, Sneak Attack, Weapon Mastery), then sorcerer, then rogue to 4. Leaning sorcerer makes him a dragon-blooded caster who duels, rather than a duelist with a spark.
+- **Swashbuckler:** Fancy Footwork, and Rakish Audacity for Cha to initiative and Sneak Attack in a one-on-one duel.
+- **Draconic Sorcery:** Draconic Resilience (extra HP, and his unarmored AC) and always-prepared draconic spells.
+- **Spells:** Shield, Shocking Grasp, Longstrider (from Magic Initiate), and 3rd-level spells such as Lightning Bolt.
+- **War Caster** gives advantage on concentration saves, which covers for having no Con save proficiency. **Mage Slayer** disrupts enemy concentration.
+- **Booming Blade with Fancy Footwork:** hit, walk away with no opportunity attack, and the target takes thunder damage if it follows. The blade cantrips come from older books and are fine to allow.
+- **Ashardalon's Stride** (*Fizban's*): 3rd level, bonus action, concentration. +20 ft. speed, no opportunity attacks, and fire damage to each creature he first moves next to on a turn.
+- **One spell slot per turn:** no Jump or Quickened leveled spell on the turn he casts the Stride. A Quickened turn also spends his Cunning Action.
+- **Weapons:** the rapier isn't Light, so rapier and dagger gets no extra attack. Vex on the rapier sets up Sneak Attack.
 
 ## Still to decide
 
