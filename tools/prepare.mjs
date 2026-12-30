@@ -10,8 +10,8 @@ import { parse, stringify } from "yaml"
 
 const [src = "content", out = "build-content"] = process.argv.slice(2)
 const TAGGED = ["type", "status", "race", "class", "location", "faction", "religion", "session"]
-const TYPES = ["index", "pc", "npc", "place", "faction", "religion", "session", "prep", "arc", "lore", "item"]
-const STATUSES = ["canon", "planned"]
+const TYPES = ["index", "pc", "npc", "place", "faction", "religion", "session", "prep", "arc", "lore", "item", "map", "encounter", "idea"]
+const STATUSES = ["canon", "planned", "toybox"]
 const BOX = ["status", "role", "kind", "race", "class", "build", "gender", "pronouns", "location", "faction", "religion", "ship", "played", "session"]
 const LABEL = { npc: "NPC", pc: "PC", build: "Build" }
 
@@ -38,7 +38,7 @@ for (const p of pages) {
   if (!p.fm.title) warn(p.file, "Missing title.")
   if (!TYPES.includes(p.fm.type)) warn(p.file, `Unknown type "${p.fm.type}". Use one of: ${TYPES.join(", ")}.`)
   if (p.fm.type === "index" || p.fm.autolink === false) continue
-  if (!STATUSES.includes(p.fm.status)) warn(p.file, `Status should be canon or planned, not "${p.fm.status}".`)
+  if (!STATUSES.includes(p.fm.status)) warn(p.file, `Status should be canon, planned or toybox, not "${p.fm.status}".`)
   for (const n of new Set([p.fm.title, ...list(p.fm.aliases)].filter(Boolean).map(String))) {
     if (names.has(n) && names.get(n) !== p.id) { warn(p.file, `"${n}" names two pages, so it is not linked automatically.`); names.set(n, null) }
     else if (!names.has(n)) names.set(n, p.id)

@@ -16,6 +16,12 @@ type: index
 
 {{list:prep}}
 
+## Toybox
+
+**[[toybox/index|Open the toybox]]:** NPCs, battle maps, encounters and ideas that aren't canon, but could be one day.
+
+{{list:toybox}}
+
 ## People
 
 **Player characters**
@@ -53,7 +59,7 @@ type: index
 
 ## Browse by tag
 
-- [[tags/type|Type]] · [[tags/race|Race]] · [[tags/class|Class]] · [[tags/location|Location]] · [[tags/faction|Faction]] · [[tags/religion|Religion]] · [[tags/session|Session]] · [[tags/status|Planned or canon]]
+- [[tags/type|Type]] · [[tags/race|Race]] · [[tags/class|Class]] · [[tags/location|Location]] · [[tags/faction|Faction]] · [[tags/religion|Religion]] · [[tags/session|Session]] · [[tags/status|Canon, planned or toybox]]
 
-> [!rules] Planned or canon?
-> **Canon** has come up at the table. **Planned** has been decided or drafted, but the players haven't met it yet. A canon page can still hold planned sections, and those are marked. **Proposed** is a suggestion nobody has settled.
+> [!rules] Canon, planned or toybox?
+> **Canon** has come up at the table. **Planned** has been decided or drafted, but the players haven't met it yet. A canon page can still hold planned sections, and those are marked. **Toybox** is loose material with no plan attached. **Proposed** is a suggestion nobody has settled.

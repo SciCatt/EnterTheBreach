@@ -12,12 +12,19 @@ Put the file in the folder that fits and start it with a fields block:
 ---
 title: First Mate Sereth Valanthe
 aliases: [Sereth Valanthe, Sereth]   # other names that should link here
-type: npc          # pc, npc, place, faction, religion, session, prep, arc, lore, item
-status: canon      # canon = has come up at the table; planned = it hasn't yet
+type: npc          # pc, npc, place, faction, religion, session, prep, arc, lore, item, map, encounter, idea
+status: canon      # canon = has come up at the table; planned = it hasn't yet; toybox = loose material
 race: Elf          # race, class, location, faction, religion and session become tags
 session: 4
 ---
 ```
+
+## The toybox
+
+`content/toybox/` holds NPCs, battle maps, encounters and ideas that aren't canon or planned, but could be used later.
+
+- Give each one its own page with `status: toybox` and the `type` that fits. It lists itself on the toybox page and the home page.
+- To use one, move its file to the folder it belongs in and change `status` to `planned`, or to `canon` once it has come up at the table. Links to its name follow it.
 
 ## Linking
 
