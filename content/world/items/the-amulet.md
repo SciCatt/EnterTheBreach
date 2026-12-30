@@ -18,9 +18,15 @@ session: [1, 2, 3, 4]
 > [!secret] What is true
 > - Something is bleeding out of it, and something else is drinking.
 > - It is deliberately a mystery. Don't over-engineer what it is.
+> - **What it is (current thinking):** an artifact of Lliira's that Lynkhab's demons and cult have been infusing with Lynkhab's essence.
+> - **Its last carrier:** a mummer of Lliira's order, now dead, who retrieved it and tried to smuggle it away from danger. The memories the party saw came from this mummer.
+> - **What the infusion is for:** the cult and demons are attuning it to Lynkhab for an event, a portal that brings her and Lliira together, with the amulet to bind Lliira. Loosely like a soulstone from Diablo, as a reference point only.
+> - **Scope:** don't make the event a Breach plot or tie it to rift rules.
 > - It came home with the Gyre Company, so the Outriders could one day lead toward where it came from.
 > - Zurguth can see it through the lookout's crow.
 
 ## Still to decide
 
-Who its owner was, and what became of them.
+- Where and when the event happens, and what else it needs.
+- Where the mummer took the amulet from.
+- How and where the mummer died.

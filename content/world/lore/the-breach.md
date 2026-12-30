@@ -10,6 +10,7 @@ status: canon
 
 - **Size:** nation-sized, about 350 miles across, but small in the grand scheme of the world.
 - **Role in stories:** mainly a hook that explains the world around it.
+- **In this campaign:** still real, and it looms large over everything, but the story is about what people are doing away from it.
 
 ## The years since
 

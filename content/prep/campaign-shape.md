@@ -7,6 +7,22 @@ status: planned
 > [!lore] In brief
 > Odyssey-style one-shots with Drake's Outriders. The first half is happiness, whimsy and camaraderie. Then the trial, then the way back up.
 
+## The spine
+
+*Still being worked out.*
+
+- **Structure:** the first five sessions are their own mini adventure: the amulet, the cultists, meeting the world and some of the cast. Everything after is also mini adventures, tied together by theme.
+- **Theme:** the intersection of culture, desire, and respect (the fear of colonizing). Each island looks at it from a different angle, and an island can lean hard on just one part.
+- **Subtext:** be careful what you wish for, because sometimes it isn't what you need.
+- **How the cultures get built:** often from a pressure that shaped the people, where the "right thing" is to lift it, and a real tension follows once it's gone.
+- **If the campaign ends early,** it was still a set of small, contained stories about a similar thing. If it reaches the end, there can be a big moment.
+
+## Island ideas
+
+- **The philosopher Vikings:** culturally Viking, organized loosely around Plato's Republic. Cursed centuries ago: every day a swarm (undead, fiends, undecided) comes out of a ruined temple or castle, and no one born in the clan can enter it. Strong warrior and communal mentality, with an unshaking hierarchy that respects wisdom.
+  - The party can end the curse and be feasted as heroes. The tension is what comes after, and how it plays out is open. One example: the party returns a year later and the young have turned on the elders.
+- **The farm island:** a sentient subspecies bred as food for a noble class, and they love it. Leans on respect, even when the people are happy and it looks plainly wrong. A mini mini adventure: one session, get in, get an answer, get out.
+
 ## The road
 
 1. **First half:** the joined town is the vibe for it.
@@ -14,6 +30,8 @@ status: planned
 3. **The turn:** the Redemption arc and the threat to Central.
 
 The full demon and Breach campaign, following the amulet, is set aside. The party still carries it.
+
+The way back up from the low point isn't worked out yet.
 
 > [!proposed] Rhythm
 > - A shore, then a circling night, where the last adventure gets told, mourned or laughed about.
