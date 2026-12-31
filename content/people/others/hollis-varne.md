@@ -16,10 +16,15 @@ session: 4
 > [!secret] What he did
 > He drugged Dorrin and had a crew take blasting powder from the Gyre stores. It became the bombs at the Return. Pell saw him that night, carting something through the street.
 
+> [!secret] What he believes
+> He is a believer in the plan of the captain of the Vespers. If it looks like he'll be captured, he will kill himself rather than be taken, but he says something first.
+
+> [!proposed] His last words, to workshop
+> "To kill a monster you must become one. Death to the mother of desire."
+
 ## Drafts to confirm
 
 > [!proposed] Who he is
 > - The Ironwake's quartermaster. His personal mark is a chalked cargo sign: a hook over a wave.
 > - Missing two fingers, and kind to Eli.
 > - He may secretly be the Hollowed Deacon, leader of the cult's cell.
-> - He thinks the League must fall because the Return enriches the Heights while the Brine starves. He bombed the bazaar knowing it was wrong.

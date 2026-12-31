@@ -26,6 +26,12 @@ faction: [Gyre Company, Outriders]
 > [!secret] It's hopeless
 > It is the same kind of hopeless plan as Lynkhab's own hope that consuming the goddess of joy would quench her desire.
 
+## Who is with him
+
+- **The plan is years in the making.** Other companies, crews and politicians may be involved, and there may be a lot of politics around it.
+- **Some of the Vespers are traitors,** but not all of them.
+- **Varne is a believer.**
+
 ## What he did
 
 1. **He came to the Lost Island** with no plan to steal anything. Its people served a warning about the prophecy, and kept an amulet of Lliira's.
@@ -40,5 +46,5 @@ It didn't go to plan, and the party has the amulet.
 
 - His name, look, voice and backstory.
 - When the amulet was poisoned, and how he got it back after the keeper ran.
-- How he is connected to the cult, and which of his crew know.
+- Who else is involved, and whether the cult knows whose plan it serves.
 - What he does next.

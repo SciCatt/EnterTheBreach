@@ -15,7 +15,7 @@ session: 2
 
 > [!secret] Her nature
 > - **Her desire is unbounded by its nature.** It covers power, prestige and more, and can become depravity if it never ends. Desire is what binds her and Lliira.
-> - **Her hope** is that consuming the goddess of joy would quench her desire and let her die. It's hopeless.
+> - **Her hope** is that consuming the goddess of joy would quench her desire and let her die. It's hopeless: starving the goddess of joy leaves only a vestige, too little to whelm her.
 
 > [!proposed] The hunter
 > The banderhobb that stalked the party in the Gray Market may have been made from a person lost to her influence.

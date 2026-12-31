@@ -3,9 +3,6 @@ title: "Arc: Redemption"
 aliases: [Redemption arc]
 type: arc
 status: toybox
-contradicts:
-  vespers-captain: Here the Vespers aren't the traitors. Their captain is now the big bad.
-  arc-penal-colony: Here the Vespers aren't the traitors. The Penal Colony arc wants a later plot that makes them truly the enemy.
 location: Open sea
 ---
 
@@ -41,7 +38,7 @@ location: Open sea
 > [!proposed] Who believes them
 > - **The witness** has already proved they'll speak up. First ally.
 > - **The warrior company** is next, mostly because it sounds like a good fight.
-> - **The Vespers** aren't the traitors. They noticed, and didn't think it was their business. *(This doesn't yet fit the plan for a later plot that makes them truly the enemy.)*
+> - **The Vespers** are split. Some are in on their captain's plan. Others noticed something and decided it wasn't their business.
 > - **Levistus,** if he still holds the navigator's soul, may be willing to bargain against demons.
 
 ## Still to decide

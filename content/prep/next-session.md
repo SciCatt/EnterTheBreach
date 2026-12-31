@@ -15,6 +15,7 @@ location: Port Calder
 - **The market:** charred barrels not yet cleared away carry the company's mark.
 - **The warehouse:** Eli recognizes a sigil of Varne's left there.
 - **The confrontation:** they face Varne at the shipyard, and a fight breaks out.
+- **If they're about to capture him:** Varne kills himself rather than be taken, but he says something first. The draft line is on his page.
 
 ## The missing powder
 
