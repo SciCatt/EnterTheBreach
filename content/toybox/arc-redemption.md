@@ -5,7 +5,6 @@ type: arc
 status: toybox
 contradicts:
   arc-penal-colony: Here the Vespers aren't the traitors. The Penal Colony arc wants a later plot that makes them truly the enemy.
-  demons-and-depravity: Rifts form near the Breach, and Central is in the middle of the sea. It works only once something is carried there.
 location: Open sea
 ---
 
@@ -25,7 +24,7 @@ location: Open sea
 > [!proposed] A place full of people who know
 > Demons feed on people doing what they know is wrong. Central runs on "don't ask, don't tell," so it is full of decent people who know and look away.
 
-**The lore problem:** rifts need to be near the Breach, and Central is in the middle of the sea. Something has to have been carried there: a piece of the Breach moved as cargo, something the cult shipped with the stolen powder, or the amulet's origin.
+**Far from the Breach:** a rift can form at Central, but it's harder there than near the Breach. Something carried there could have helped it along: a piece of the Breach moved as cargo, something the cult shipped with the stolen powder, or the amulet's origin.
 
 ## Shape
 
@@ -47,6 +46,6 @@ location: Open sea
 ## Still to decide
 
 - What happens to the people on the island after a loss? The colony is still running.
-- What was carried to Central, and by whom.
+- Whether anything was carried to Central, and by whom.
 - How many low sessions before the turn. Two or three are suggested, each with a small win.
 - Whether the navigator can come back at all.
