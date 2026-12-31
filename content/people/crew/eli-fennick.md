@@ -24,7 +24,7 @@ session: [3, 4]
 - **Scars:** faint white crimson-rite cuts across his palms, hidden in his sleeves.
 
 > [!secret] Secret
-> He carries the lycan curse and was trained to master it. Drake knows, Sereth suspects, the crew doesn't. If the curse is ever turned toward something he knows is wrong, that is exactly what the demons feed on.
+> He carries the lycan curse and was trained to master it. Drake knows, Sereth suspects, the crew doesn't. If the curse ever turns him against who he is, that is exactly what the demons feed on.
 
 ## Backstory
 

@@ -31,7 +31,7 @@ These need an answer, not a moral. The question a culture asks can be as simple 
 - **Joy and desire:** joy is whelmed desire. That doesn't mean a desire was met; it means the desire is the kind that can be whelmed. Some can, and are joyful. Others never can. Lynkhab's desire to die is the largest of them.
 - **The larger plot:** Lynkhab's machinations keep moving whatever the party does. She isn't the big bad. The captain of the Vespers is, and he drives the main story.
 
-**The physics underneath:** demons feed on depravity. See Demons and Depravity.
+**The physics underneath:** demons feed on depravity, which isn't the same as evil. See Demons and Depravity.
 
 ## How the islands are built
 

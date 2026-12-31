@@ -38,7 +38,7 @@ faction: [Gyre Company, Outriders]
 > [!secret] Zeff
 > An older cook was stranded with him, secretly gave him all the food, and paid for it with his own leg. He is dead, and how he died is heavier than Leo lets on. Check with the players before going further, and imply it rather than describe it.
 
-A possible tie to the world's lore: a starving person's choice between despair and depravity is the defining example of how a rift takes hold.
+A possible tie to the world's lore: hunger is the defining example of the line between despair and depravity. Zeff is its opposite. In the same hunger, he gave the boy everything.
 
 ## Build
 

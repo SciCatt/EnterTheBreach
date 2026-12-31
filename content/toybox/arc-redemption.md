@@ -3,6 +3,8 @@ title: "Arc: Redemption"
 aliases: [Redemption arc]
 type: arc
 status: toybox
+contradicts:
+  demons-and-depravity: Here Central is vulnerable because decent people know something is wrong and look away. Under the new rule, that may not be depravity.
 location: Open sea
 ---
 

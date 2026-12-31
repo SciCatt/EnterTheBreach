@@ -17,7 +17,7 @@ kind: Island
 ## On the compass
 
 - **Joy and desire:** they desire an end to the fighting. Friends die, and to them the demons pouring out are ontologically evil. Their joy is in their culture and traditions, and in the brotherhood forged on the battlefield.
-- **The desire to fight** is in some ways an unwhelmable one. Pointed at evil, joy can still be found in the brotherhood around it. Pointed aimlessly, or at each other because they lack direction, it might become depravity.
+- **The desire to fight** is in some ways an unwhelmable one. Pointed at evil, joy can still be found in the brotherhood around it. Pointed aimlessly, it's only aimless. Pointed at each other, it becomes depravity: brotherhood is who they were, and it ends with no one left.
 - **What comes next:** do they keep fighting, or begin to restructure their culture, whatever that looks like?
 - **What it asks of the party:** nothing super serious, and no grand moral. How do they respond to "what now?", and how do they interact with a culture that is so war-forward?
 
