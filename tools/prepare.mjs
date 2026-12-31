@@ -34,7 +34,7 @@ for (const rel of fs.readdirSync(src, { recursive: true })) {
 
 const byId = (id) => pages.find((p) => p.id === id)
 const isToy = (p) => p?.fm.status === "toybox"
-// Core crew, and people and arcs in the toybox, must say something about the campaign's question (content/compass.md).
+// Core crew, and people and arcs in the toybox, must say something about the campaign's questions (content/compass.md).
 const needsCompass = (p) => p.fm.type !== "index" && (path.posix.dirname(p.id) === "people/crew" || (isToy(p) && ["npc", "faction", "arc", "idea"].includes(p.fm.type)))
 
 // contradicts: { page: why }. Works in both directions, so only one of the two pages needs the field.
@@ -119,7 +119,7 @@ function notes(p) {
   if (clash(p, false).length) s += "> [!clash] Contradicts canon. Needs a change\n" + why(clash(p, false))
   if (clash(p, true).length) s += "> [!toy] Contradicts another toy\n" + why(clash(p, true))
   if (p.fm.draft) s += "> [!draft] Draft\n> Canon, but still being worked on.\n\n"
-  if (needsCompass(p)) s += p.fm.compass ? `> [!compass] [[compass|The Compass]]\n> ${p.fm.compass}\n\n` : "> [!unlinked] Not on the compass yet\n> Nothing here speaks to the campaign's question. See [[compass|the Compass]].\n\n"
+  if (needsCompass(p)) s += p.fm.compass ? `> [!compass] [[compass|The Compass]]\n> ${p.fm.compass}\n\n` : "> [!unlinked] Not on the compass yet\n> This page doesn't answer the campaign's questions yet. See [[compass|the Compass]].\n\n"
   return s
 }
 

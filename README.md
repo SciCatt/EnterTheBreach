@@ -15,7 +15,7 @@ aliases: [Sereth Valanthe, Sereth]   # other names that should link here
 type: npc          # pc, npc, place, faction, religion, session, prep, arc, lore, item, map, encounter, idea
 status: canon      # canon = true in the world, seen or not; toybox = possible; planned = the next session's prep only
 draft: true        # optional: canon that is still being worked on
-compass: One line  # core crew and toybox people and arcs: what they say about the campaign's question
+compass: One line  # core crew and toybox people and arcs: their answer to the campaign's questions, in brief
 race: Elf          # race, class, location, faction, religion and session become tags
 session: 4
 ---
@@ -35,7 +35,7 @@ session: 4
 - **Promote only what gets used.** When a toy comes up in play, only the part that happened becomes canon.
 - **Planned** is only for the next session's prep, in `content/prep/`.
 - **Crew without a name** stay in `content/people/crew/` with `status: toybox`, except the navigator, who is canon. The job is canon; the person isn't yet.
-- **The compass:** `content/compass.md` holds the campaign's question. It is canon, so it never mentions toys. Core crew, and toybox people and arcs, need a `compass:` line saying how they speak to it. Pages without one flag themselves, and get the tag `toybox/no-compass` or `canon/no-compass`. The DM settles the line, so don't fill one in as a guess.
+- **The compass:** `content/compass.md` holds the questions asked of every story. It is canon, so it never mentions toys. Core crew, and toybox people and arcs, need a `compass:` line that sums up their answer. A longer answer can go in an "On the compass" section. Pages without one flag themselves, and get the tag `toybox/no-compass` or `canon/no-compass`. The DM settles the line, so don't fill one in as a guess.
 
 ## The toybox
 
