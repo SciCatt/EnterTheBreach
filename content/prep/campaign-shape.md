@@ -21,8 +21,7 @@ status: planned
 
 - **The philosopher Vikings:** culturally Viking, organized loosely around Plato's Republic. Cursed centuries ago: every day a swarm (undead, fiends, undecided) comes out of a ruined temple or castle, and no one born in the clan can enter it. Strong warrior and communal mentality, with an unshaking hierarchy that respects wisdom.
   - The party can end the curse and be feasted as heroes. The tension is what comes after, and how it plays out is open. One example: the party returns a year later and the young have turned on the elders.
-  - **Another way it could go: "okay, but what now?"** Generations of fighting have warped the whole society, and they realize they don't know why they stayed. Some want to go find more to fight. If the party points them to the Breach, a Persuasion check decides how many go, from a few dozen to the whole town (thousands), a self-sustaining army.
-  - **The reward:** after another mini adventure, the wizard gets a *Sending* calling them to Central. The PCs receive a medal of valor, and Drake's company gains 1,000 points and climbs to #15.
+  - One full version of the story is in the toybox: [[the-vikings-medal]].
 - **The farm island:** a sentient subspecies bred as food for a noble class, and they love it. Leans on respect, even when the people are happy and it looks plainly wrong. A mini mini adventure: one session, get in, get an answer, get out.
 
 ## The road
@@ -46,4 +45,4 @@ The way back up from the low point isn't worked out yet.
 > - The warrior company, met as friendly rivals in a contest that is pure fun.
 > - The Vespers, being merely annoying.
 > - Central, seen first as impressive and exciting.
-> - A small broken rule that turns out fine and gets laughed off. The medal for the philosopher Vikings could be the large version: the Gyre rewards the same kind of interference it later puts on trial.
+> - A small broken rule that turns out fine and gets laughed off.

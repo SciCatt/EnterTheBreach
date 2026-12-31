@@ -38,14 +38,12 @@ The **Outriders** are a branch under the same Grand Admiral, with a much shorter
 
 ## How the ranking works
 
-> [!planned] Current thinking, not yet at the table
-> - Companies are ranked by the feats they perform. Feats earn points, and points move a company up or down the twenty.
-> - Great feats are honored at Central. The crew responsible can be called there for an award, such as a medal of valor.
-> - **For scale:** sending an army to the Breach is worth about 1,000 points, enough to move Drake's company up two or three places, to #15.
+- Companies are ranked by the feats they perform. Feats earn points, and points move a company up or down the twenty.
+- What a crew does on its own adventures counts, so the party's actions can change where Drake's company stands.
+- Each company's points are listed with the twenty companies. The numbers aren't set yet.
 
 > [!proposed] Suggested, not settled
 > - **What counts as a feat** is what the Gyre can see arrive: charts, routes, goods, allies, soldiers. Nobody scores what happened to the island afterward.
-> - **Rough sizes:** a charted shore 50, a trade agreement 200, a lasting alliance 500, a feat people tell stories about 1,000.
 > - **Why Drake sits near the bottom:** his crew's best work doesn't show up in a hold, so it never gets counted.
 
 ## The rules
@@ -69,7 +67,7 @@ The **Outriders** are a branch under the same Grand Admiral, with a much shorter
 
 ## Still to decide
 
-- What a high rank gets you, who awards the points, and why Drake's company is #18.
+- How many points each feat is worth, what a high rank gets you, who awards the points, and why Drake's company is #18.
 - The Admiral of the Outriders' name, look and voice.
 - Who the other named people are at each level.
 - What happens when the Grand Admiral and the President disagree.
