@@ -17,4 +17,4 @@ status: canon
 World history spans about 100 years, and stories can be set at any point after the Breach.
 
 - **About 20 years after:** One-Shot 1 in Hallenmark and One-Shot 2 in the Meridian Empire.
-- **About 80 years after:** the Tessaline campaign. On a human-dominated continent, the few who clearly remember the world before it, mostly long-lived peoples, are few and far between. Sereth is one.
+- **About 80 years after:** *Journey to the End of the Earth*. On a human-dominated continent, the few who clearly remember the world before it, mostly long-lived peoples, are few and far between. Sereth is one.

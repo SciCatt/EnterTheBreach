@@ -2,6 +2,7 @@
 title: "Session 1: The Return"
 aliases: [Session 1]
 type: session
+campaign: Journey to the End of the Earth
 status: canon
 played: October 2026
 location: Port Calder

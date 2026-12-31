@@ -3,6 +3,9 @@ title: "Arc: Redemption"
 aliases: [Redemption arc]
 type: arc
 status: toybox
+contradicts:
+  arc-penal-colony: Here the Vespers aren't the traitors. The Penal Colony arc wants a later plot that makes them truly the enemy.
+  demons-and-depravity: Rifts form near the Breach, and Central is in the middle of the sea. It works only once something is carried there.
 location: Open sea
 ---
 

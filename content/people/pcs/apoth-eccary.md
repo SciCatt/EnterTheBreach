@@ -2,6 +2,7 @@
 title: Apoth Eccary
 aliases: [Apoth]
 type: pc
+campaign: Journey to the End of the Earth
 status: canon
 race: [Elf, Drow]
 class: Cleric

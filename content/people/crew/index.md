@@ -19,7 +19,7 @@ The thirteen people aboard Drake's fleet who need a strong foundation. Hundreds 
 
 ## Toybox
 
-The job is canon: the fleet has someone doing it. The person isn't settled yet, so anything on these pages can change or contradict itself.
+The job is canon: the fleet has someone doing it. The person isn't settled yet, so anything on these pages can change.
 
 | Role | Who | Race | Class |
 | --- | --- | --- | --- |

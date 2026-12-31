@@ -2,6 +2,7 @@
 title: "Session 2: The Gray Market"
 aliases: [Session 2, gray market, Gray Market]
 type: session
+campaign: Journey to the End of the Earth
 status: canon
 played: October 2026 (Halloween special)
 location: Port Calder

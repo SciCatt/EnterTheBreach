@@ -17,5 +17,8 @@ kind: Island
 
 These can contradict each other.
 
-- **A year later:** the party returns, and the young have turned on the elders.
-- **"Okay, but what now?"** They leave to fight at the Breach: [[the-vikings-medal|The Vikings' Medal]].
+- **They stay:** [[vikings-a-year-later|The Vikings, a Year Later]].
+- **They leave** to fight at the Breach: [[the-vikings-medal|The Vikings' Medal]].
+
+> [!proposed] A start on the compass
+> They want the curse gone, then have no purpose.

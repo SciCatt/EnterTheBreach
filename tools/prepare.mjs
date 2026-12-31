@@ -9,10 +9,10 @@ import { execFileSync } from "node:child_process"
 import { parse, stringify } from "yaml"
 
 const [src = "content", out = "build-content"] = process.argv.slice(2)
-const TAGGED = ["type", "status", "race", "class", "location", "faction", "religion", "session"]
-const TYPES = ["index", "pc", "npc", "place", "faction", "religion", "session", "prep", "arc", "lore", "item", "map", "encounter", "idea"]
+const TAGGED = ["type", "status", "campaign", "race", "class", "location", "faction", "religion", "session"]
+const TYPES = ["index", "pc", "npc", "place", "faction", "religion", "campaign", "session", "prep", "arc", "lore", "item", "map", "encounter", "idea"]
 const STATUSES = ["canon", "planned", "toybox"]
-const BOX = ["status", "role", "kind", "race", "class", "build", "gender", "pronouns", "location", "faction", "religion", "ship", "played", "session"]
+const BOX = ["status", "campaign", "role", "kind", "race", "class", "build", "gender", "pronouns", "location", "faction", "religion", "ship", "played", "session"]
 const LABEL = { npc: "NPC", pc: "PC", build: "Build" }
 
 const list = (v) => (v == null ? [] : Array.isArray(v) ? v : [v])
@@ -36,6 +36,26 @@ const byId = (id) => pages.find((p) => p.id === id)
 const isToy = (p) => p?.fm.status === "toybox"
 // Core crew, and people and arcs in the toybox, must say something about the campaign's question (content/compass.md).
 const needsCompass = (p) => p.fm.type !== "index" && (path.posix.dirname(p.id) === "people/crew" || (isToy(p) && ["npc", "faction", "arc", "idea"].includes(p.fm.type)))
+
+// contradicts: { page: why }. Works in both directions, so only one of the two pages needs the field.
+// A toy that contradicts canon must change. Two toys may contradict each other.
+const lookup = (n) => pages.find((p) => p.id === n) ?? pages.find((p) => p.id.endsWith("/" + n))
+const clashes = new Map(pages.map((p) => [p.id, []]))
+for (const p of pages) for (const [n, why] of Object.entries(p.fm.contradicts ?? {})) {
+  const q = lookup(n)
+  if (!q) { warn(p.file, `Contradicts "${n}", which isn't a page.`); continue }
+  clashes.get(p.id).push({ page: q, why })
+  clashes.get(q.id).push({ page: p, why })
+  if (!isToy(p) && !isToy(q)) warn(p.file, `Two canon pages contradict each other: "${p.id}" and "${q.id}".`)
+}
+const clash = (p, toy) => isToy(p) ? clashes.get(p.id).filter((c) => isToy(c.page) === toy) : []
+for (const p of pages) for (const c of clash(p, false)) warn(p.file, `This toy contradicts canon: "${c.page.id}".`)
+const noCompass = (p) => needsCompass(p) && !p.fm.compass
+const flags = (p) => !isToy(p) ? (noCompass(p) ? ["canon/no-compass"] : []) : [
+  ...(clash(p, false).length ? ["toybox/contradicts-canon"] : []),
+  ...(clash(p, true).length ? ["toybox/contradicts-toy"] : []),
+  ...(noCompass(p) ? ["toybox/no-compass"] : []),
+]
 
 // name -> page id. A name claimed by two pages is never linked automatically.
 const names = new Map()
@@ -80,22 +100,24 @@ function link(body, self, nolink = []) {
 }
 
 // {{list:folder}} becomes links to every page in that folder, sorted by title. {{list:folder toybox}} keeps one status.
-// {{compass:linked}} and {{compass:missing}} list the pages that need a compass line, with or without one.
+// {{toys:no-compass}} (or contradicts-canon, contradicts-toy) lists the toys with that flag.
 function expand(body) {
-  const show = (ps, extra = () => "") => ps
+  const show = (ps) => ps
     .sort((a, b) => String(a.fm.title).localeCompare(String(b.fm.title), "en", { numeric: true }))
-    .map((p) => `- [[${p.id}|${p.fm.title}]]${extra(p)}`).join("\n") || "*Nothing yet.*"
+    .map((p) => `- [[${p.id}|${p.fm.title}]]`).join("\n") || "*Nothing right now.*"
   return body
     .replace(/\{\{list:([^}\s]+)(?:\s+(\w+))?\}\}/g, (_, dir, status) => show(pages.filter((p) =>
       path.posix.dirname(p.id) === dir && p.fm.type !== "index" && (!status || p.fm.status === status))))
-    .replace(/\{\{compass:(linked|missing)\}\}/g, (_, want) => show(
-      pages.filter((p) => needsCompass(p) && !!p.fm.compass === (want === "linked")), (p) => p.fm.compass ? `: ${p.fm.compass}` : ""))
+    .replace(/\{\{toys:([\w-]+)\}\}/g, (_, flag) => show(pages.filter((p) => flags(p).includes("toybox/" + flag))))
 }
 
 // Notes at the top of a page: toy, draft, and its line about the compass.
 function notes(p) {
   let s = ""
-  if (isToy(p)) s += "> [!toy] Toybox\n> Possible, not canon. This can contradict canon and other toys.\n\n"
+  if (isToy(p)) s += "> [!toy] Toybox\n> Possible, not canon. It can contradict other toys, but not canon.\n\n"
+  const why = (cs) => cs.map((c) => `> - [[${c.page.id}|${c.page.fm.title}]]: ${c.why}`).join("\n") + "\n\n"
+  if (clash(p, false).length) s += "> [!clash] Contradicts canon. Needs a change\n" + why(clash(p, false))
+  if (clash(p, true).length) s += "> [!toy] Contradicts another toy\n" + why(clash(p, true))
   if (p.fm.draft) s += "> [!draft] Draft\n> Canon, but still being worked on.\n\n"
   if (needsCompass(p)) s += p.fm.compass ? `> [!compass] [[compass|The Compass]]\n> ${p.fm.compass}\n\n` : "> [!unlinked] Not on the compass yet\n> Nothing here speaks to the campaign's question. See [[compass|the Compass]].\n\n"
   return s
@@ -142,7 +164,7 @@ for (const p of pages) {
     if (pages.some((q) => isToy(q) && (q.id === w[1] || q.id.endsWith("/" + w[1])))) warn(p.file, `Canon links to the toy "${w[1]}".`)
   }
   const fm = { ...p.fm }
-  fm.tags = [...new Set([...list(fm.tags), ...(fm.type === "index" ? [] : TAGGED.flatMap((k) => list(fm[k]).map((v) => `${k}/${slug(v)}`))), ...(p.fm.draft ? ["status/draft"] : []), ...(needsCompass(p) ? [p.fm.compass ? "compass/linked" : "compass/missing"] : [])])]
+  fm.tags = [...new Set([...list(fm.tags), ...(fm.type === "index" ? [] : TAGGED.flatMap((k) => list(fm[k]).map((v) => `${k}/${slug(v)}`))), ...(p.fm.draft ? ["status/draft"] : []), ...(fm.type === "index" ? [] : flags(p))])]
   try {
     const d = execFileSync("git", ["log", "-1", "--format=%cI", "--", p.file], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim()
     if (d) fm.modified = d

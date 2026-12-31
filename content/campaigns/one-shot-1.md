@@ -1,7 +1,8 @@
 ---
 title: "One-Shot 1: The Prince's Expedition"
 aliases: [One-Shot 1]
-type: session
+type: campaign
+campaign: The Prince's Expedition
 status: canon
 nolink: [Edric, Pell]
 location: Hallenmark

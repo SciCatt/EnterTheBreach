@@ -3,14 +3,20 @@ title: Enter the Breach
 type: index
 ---
 
-> [!lore] The Tessaline campaign
+> [!lore] Journey to the End of the Earth
 > About 80 years after the Breach, three strangers were caught up when a demon-backed cult attacked the Return, the Gyre Company's homecoming festival. Now they work for Captain Bastian Drake, and the powder that made the bombs came from inside the Gyre.
 
-**Pick up here:** [[prep/next-session|Next Session]] · [[sessions/session-4|Last time]] · [[compass|The Compass]]
+**Pick up here:** [[prep/next-session|Next Session]] · [[campaigns/journey/session-4|Last time]] · [[compass|The Compass]]
 
-## Sessions
+## Campaigns
 
-{{list:sessions}}
+**[[campaigns/journey/index|Journey to the End of the Earth]]**
+
+{{list:campaigns/journey}}
+
+**Other campaigns in this world**
+
+{{list:campaigns}}
 
 ## Prep
 
@@ -63,7 +69,7 @@ type: index
 
 ## Browse by tag
 
-- [[tags/type|Type]] · [[tags/race|Race]] · [[tags/class|Class]] · [[tags/location|Location]] · [[tags/faction|Faction]] · [[tags/religion|Religion]] · [[tags/session|Session]] · [[tags/status|Canon, planned or toybox]] · [[tags/compass|Compass]]
+- [[tags/type|Type]] · [[tags/race|Race]] · [[tags/class|Class]] · [[tags/location|Location]] · [[tags/faction|Faction]] · [[tags/religion|Religion]] · [[tags/session|Session]] · [[tags/status|Canon, planned or toybox]] · [[tags/campaign|Campaign]] · [[tags/toybox/no-compass|Toys without a compass]]
 
 > [!rules] Canon, planned or toybox?
-> **Canon** is true in the world, whether or not the players have seen it. Session tags show what has come up at the table. **Toybox** is possible: toys can contradict canon and each other. **Planned** is only the next session's prep. **Proposed** is a suggestion nobody has settled, and **draft** is canon still being worked on.
+> **Canon** is true in the world, whether or not the players have seen it. Session tags show what has come up at the table. **Toybox** is possible: toys can contradict each other, but not canon. **Planned** is only the next session's prep. **Proposed** is a suggestion nobody has settled, and **draft** is canon still being worked on.

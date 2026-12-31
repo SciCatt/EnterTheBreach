@@ -2,6 +2,7 @@
 title: Rae Espada
 aliases: [Rae]
 type: pc
+campaign: Journey to the End of the Earth
 status: canon
 race: [Elf, Moon elf]
 class: Bard

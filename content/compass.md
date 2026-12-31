@@ -22,21 +22,11 @@ draft: true
 - **Structure:** the first five sessions are their own mini adventure. Everything after is also mini adventures, tied together by theme.
 - **If the campaign ends early,** it was still a set of small, contained stories about a similar thing. If it reaches the end, there can be a big moment.
 
-## The rule
+## Who speaks to it
 
-Every core crew member, and every person or arc in the toybox, should have something to say about the question. Any that don't are flagged on their own page and listed here.
-
-## Points at the compass
-
-{{compass:linked}}
-
-## Not linked yet
-
-{{compass:missing}}
+Every core crew member should have something to say about the question. A page that doesn't yet is flagged at the top.
 
 > [!proposed] Places to start
-> - **The philosopher Vikings** want the curse gone, then have no purpose.
-> - **The farm islanders** want to be eaten.
 > - **The navigator** is paying for an ancestor's wish.
 > - **Edric** got what he asked for and is happy, which keeps it from being a sermon.
 

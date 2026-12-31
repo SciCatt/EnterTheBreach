@@ -2,6 +2,7 @@
 title: Captain Aldric Vane
 aliases: [Aldric Vane, Captain Vane, Vane]
 type: npc
+campaign: The Prince's Expedition
 status: canon
 role: Guard captain
 race: Human

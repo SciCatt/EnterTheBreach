@@ -115,7 +115,7 @@ article { container-type: inline-size; }
   .callout-title-inner, .callout-title-inner p { font-size: 0.98rem; font-style: normal; }
 }
 .callout[data-callout="rules"] { border-top: 3px solid var(--tertiary); border-bottom: 3px solid var(--tertiary); }
-.callout[data-callout="secret"] {
+.callout[data-callout="secret"], .callout[data-callout="clash"] {
   outline: 1px solid var(--secondary);
   outline-offset: -4px;
   padding: 0.9rem 1.1rem;

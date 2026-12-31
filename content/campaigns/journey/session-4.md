@@ -2,6 +2,7 @@
 title: "Session 4: The Missing Barrels"
 aliases: [Session 4]
 type: session
+campaign: Journey to the End of the Earth
 status: canon
 played: December 2026
 location: Port Calder

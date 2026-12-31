@@ -2,6 +2,7 @@
 title: "Session 3: Two Roads from Port Calder"
 aliases: [Session 3]
 type: session
+campaign: Journey to the End of the Earth
 status: canon
 played: November 2026
 location: Port Calder

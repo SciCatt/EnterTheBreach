@@ -1,6 +1,7 @@
 ---
 title: Prince Edric
 type: npc
+campaign: The Prince's Expedition
 status: canon
 nolink: [Edric]
 role: Prince of Hallenmark

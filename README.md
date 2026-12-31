@@ -24,12 +24,18 @@ session: 4
 ## Canon and toys
 
 - **Canon** is true in the world, whether or not the players have seen it. The `session` field shows what has come up at the table.
-- **Toys** can contradict canon and each other. Each toybox page gets a banner saying so.
+- **Toys** can contradict each other, but not canon. Record it on either toy, and both get a banner and a tag:
+
+  ```yaml
+  contradicts:
+    the-vikings-medal: Here the clan stays on the island.
+  ```
+- **When something becomes canon,** check every toy against it. If one contradicts it, add the canon page to that toy's `contradicts`. It is then flagged as needing a change, and the build log warns about it. If a whole toy page is switched to canon, toys already marked against it are flagged automatically.
 - **Canon never leans on a toy.** Toys can link to canon, not the reverse. Automatic links follow this, and the build log warns about hand-made ones. When a page mixes both, split it.
 - **Promote only what gets used.** When a toy comes up in play, only the part that happened becomes canon.
 - **Planned** is only for the next session's prep, in `content/prep/`.
 - **Crew without a name** stay in `content/people/crew/` with `status: toybox`, except the navigator, who is canon. The job is canon; the person isn't yet.
-- **The compass:** `content/compass.md` holds the campaign's question. Core crew, and toybox people and arcs, need a `compass:` line saying how they speak to it. Pages without one are flagged automatically and listed there. The DM settles the line, so don't fill one in as a guess.
+- **The compass:** `content/compass.md` holds the campaign's question. It is canon, so it never mentions toys. Core crew, and toybox people and arcs, need a `compass:` line saying how they speak to it. Pages without one flag themselves, and get the tag `toybox/no-compass` or `canon/no-compass`. The DM settles the line, so don't fill one in as a guess.
 
 ## The toybox
 
@@ -37,6 +43,10 @@ session: 4
 
 - Give each one its own page with `status: toybox` and the `type` that fits. It lists itself on the toybox page and the home page.
 - To use one, move its file to the folder it belongs in and change `status` to `canon`. Links to its name follow it.
+
+## Campaigns
+
+`content/campaigns/` holds what happened at the table. *Journey to the End of the Earth* is the current campaign, with its sessions in `journey/`. The one-shots are separate campaigns in the same world. The `campaign` field tags a page with the one it belongs to.
 
 ## Linking
 

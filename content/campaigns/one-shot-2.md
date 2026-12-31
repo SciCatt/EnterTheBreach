@@ -1,7 +1,8 @@
 ---
 title: "One-Shot 2: Penmara"
 aliases: [One-Shot 2]
-type: session
+type: campaign
+campaign: Penmara
 status: canon
 location: Meridian Empire
 played: About 20 years after the Breach
