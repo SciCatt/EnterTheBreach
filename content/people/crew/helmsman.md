@@ -2,7 +2,7 @@
 title: The Helmsman
 aliases: [the helmsman]
 type: npc
-status: planned
+status: toybox
 role: Helmsman
 faction: [Gyre Company, Outriders]
 ---

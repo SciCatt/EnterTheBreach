@@ -41,7 +41,7 @@ session: [1, 2, 3, 4]
 - **Session 3, Two Roads:** distrusted Croft along with the party and skipped the council. Beat Old Jory Tarrow, the Drowned Lantern's fiddler, in a bard-off.
 - **Session 4, The Missing Barrels:** first downstairs in the morning. Persuaded the exhausted requisitions clerk to hand over documents, then performed in the office and glitter-bombed it.
 
-> [!planned] Hooks to try
+> [!proposed] Hooks to try
 > - Someone who recognizes the gladiator: a former opponent, a scar, an old arena name shouted from a crowd.
 > - A formal dinner or noble court where the etiquette is a real test.
 > - A rival performer: Drake is Rae's competitor for the room, and Old Jory could sign on as shantyman.

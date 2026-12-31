@@ -2,7 +2,7 @@
 title: Drake's Fleet
 aliases: [Drake's company, Brazen Gale, joined town, circling night]
 type: faction
-status: planned
+status: canon
 kind: Outrider company, ranked 18
 faction: [Gyre Company, Outriders]
 ---

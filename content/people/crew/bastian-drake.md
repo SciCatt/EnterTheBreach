@@ -49,7 +49,6 @@ session: [3, 4]
 - **Rae Espada:** two showmen competing for the room.
 - **Sereth Valanthe:** she runs the ship while he runs his mouth. She can and will drag him out of a room by force. He lets her.
 - **Eli Fennick:** Drake knows about the lycan curse.
-- **The barkeep:** he is not immune to her thrown bottles.
 
 ## With the party
 

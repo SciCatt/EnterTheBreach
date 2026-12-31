@@ -2,7 +2,7 @@
 title: Edric
 autolink: false
 type: npc
-status: planned
+status: canon
 role: Lookout
 race: [Elf, High elf]
 class: [Wizard, Warlock]

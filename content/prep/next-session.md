@@ -40,7 +40,7 @@ The battle map is 30 x 22 squares at 70 px, in player and DM versions.
 
 ## Still to decide
 
-- **Who is behind Varne.** A clerk in Penn's office, a forged signature, a name that doesn't exist, or someone senior in the Gyre. The last would tie in with the amulet arriving on a Gyre ship.
+- **Who is behind Varne.** Options are in the toybox: [[varnes-master|Who Varne Answers To]].
 - **How far they get.** Suggested: they catch the hands and break up the cell, but the signature points somewhere they can't reach yet.
 - **What Drake knows.** Probably nothing yet.
 

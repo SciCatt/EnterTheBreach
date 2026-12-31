@@ -36,8 +36,7 @@ Trained to master the lycan curse. Drake took him off the street when no one els
 - **Sereth:** suspects the curse.
 - **Pell:** his friend in the Ironwake.
 - **Apoth:** a cleric is who he'd most want, and most fear, to confide in.
-- **The barkeep:** mothers him. *(Planned)*
-- **[[edric|Edric]], the lookout:** was once hurt by something that didn't mean to, and can talk to Eli about it. *(Planned)*
+- **[[edric|Edric]], the lookout:** was once hurt by something that didn't mean to, and can talk to Eli about it.
 
 ## With the party
 

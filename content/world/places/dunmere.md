@@ -2,7 +2,7 @@
 title: Dunmere
 aliases: [Waymark Library]
 type: place
-status: planned
+status: canon
 kind: City
 location: [Tessaline League, Dunmere]
 ---
@@ -12,4 +12,4 @@ location: [Tessaline League, Dunmere]
 
 Once the bustling center of the League and its gateway to the richest land routes. Now it is the League's staging ground: a normal, lived-in city, heavily militarized.
 
-**The Waymark Library** is where the amulet could be studied. It was the goal of the unused road from Port Calder.
+**The Waymark Library** is where the amulet could be studied.

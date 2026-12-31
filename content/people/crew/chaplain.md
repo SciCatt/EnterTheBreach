@@ -1,7 +1,7 @@
 ---
 title: Chaplain
 type: npc
-status: planned
+status: canon
 role: Chaplain
 race: Goliath
 class: Barbarian

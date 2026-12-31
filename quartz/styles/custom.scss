@@ -120,7 +120,7 @@ article { container-type: inline-size; }
   outline-offset: -4px;
   padding: 0.9rem 1.1rem;
 }
-.callout[data-callout="planned"], .callout[data-callout="proposed"] {
+.callout[data-callout="planned"], .callout[data-callout="proposed"], .callout[data-callout="toy"], .callout[data-callout="draft"], .callout[data-callout="unlinked"], .callout[data-callout="compass"] {
   background: none;
   border: 2px dashed var(--gray);
 }

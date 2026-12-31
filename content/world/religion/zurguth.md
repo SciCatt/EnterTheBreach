@@ -1,7 +1,7 @@
 ---
 title: Zurguth
 type: religion
-status: planned
+status: canon
 kind: Eldritch horror
 religion: Zurguth
 ---

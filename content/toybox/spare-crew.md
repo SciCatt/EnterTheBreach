@@ -1,7 +1,7 @@
 ---
 title: Spare Crew Ideas
 type: prep
-status: planned
+status: toybox
 ---
 
 > [!proposed] None of these are adopted

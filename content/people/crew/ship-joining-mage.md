@@ -2,7 +2,7 @@
 title: The Ship-Joining Mage
 aliases: [the ship-joining mage]
 type: npc
-status: planned
+status: toybox
 role: Joins the ships
 class: Wizard
 faction: [Gyre Company, Outriders]

@@ -20,7 +20,7 @@ type: index
 
 ![[isle-chart.webp]]
 
-The navigator's chart, to be named by the party. More on [[unnamed-isle|the Unnamed Isle]].
+The navigator's chart, to be named by the party. From the toybox: [[unnamed-isle|the Unnamed Isle]].
 
 ## Not here yet
 

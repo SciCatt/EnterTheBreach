@@ -13,30 +13,42 @@ Put the file in the folder that fits and start it with a fields block:
 title: First Mate Sereth Valanthe
 aliases: [Sereth Valanthe, Sereth]   # other names that should link here
 type: npc          # pc, npc, place, faction, religion, session, prep, arc, lore, item, map, encounter, idea
-status: canon      # canon = has come up at the table; planned = it hasn't yet; toybox = loose material
+status: canon      # canon = true in the world, seen or not; toybox = possible; planned = the next session's prep only
+draft: true        # optional: canon that is still being worked on
+compass: One line  # core crew and toybox people and arcs: what they say about the campaign's question
 race: Elf          # race, class, location, faction, religion and session become tags
 session: 4
 ---
 ```
 
+## Canon and toys
+
+- **Canon** is true in the world, whether or not the players have seen it. The `session` field shows what has come up at the table.
+- **Toys** can contradict canon and each other. Each toybox page gets a banner saying so.
+- **Canon never leans on a toy.** Toys can link to canon, not the reverse. Automatic links follow this, and the build log warns about hand-made ones. When a page mixes both, split it.
+- **Promote only what gets used.** When a toy comes up in play, only the part that happened becomes canon.
+- **Planned** is only for the next session's prep, in `content/prep/`.
+- **Crew without a name** stay in `content/people/crew/` with `status: toybox`, except the navigator, who is canon. The job is canon; the person isn't yet.
+- **The compass:** `content/compass.md` holds the campaign's question. Core crew, and toybox people and arcs, need a `compass:` line saying how they speak to it. Pages without one are flagged automatically and listed there. The DM settles the line, so don't fill one in as a guess.
+
 ## The toybox
 
-`content/toybox/` holds NPCs, battle maps, encounters and ideas that aren't canon or planned, but could be used later.
+`content/toybox/` holds NPCs, battle maps, encounters and ideas that aren't canon, but could be used later.
 
 - Give each one its own page with `status: toybox` and the `type` that fits. It lists itself on the toybox page and the home page.
-- To use one, move its file to the folder it belongs in and change `status` to `planned`, or to `canon` once it has come up at the table. Links to its name follow it.
+- To use one, move its file to the folder it belongs in and change `status` to `canon`. Links to its name follow it.
 
 ## Linking
 
 - The first mention of a page's title or alias in each section links to it automatically, on every page.
 - Write `[[sereth-valanthe]]` or `[[sereth-valanthe|the first mate]]` to add a link by hand.
 - Add `autolink: false` to a page whose name is also an ordinary word, or `nolink: [Edric]` to stop one name linking on one page.
-- `{{list:people/crew}}` lists every page in that folder.
-- A name claimed by two pages isn't linked. The build log warns about it.
+- `{{list:people/crew}}` lists every page in that folder, and `{{list:people/crew toybox}}` only those with that status.
+- If a toy and a canon page claim the same name, canon gets the link. Otherwise a name claimed by two pages isn't linked. The build log warns about it.
 
 ## Boxes
 
-`> [!read]` description · `> [!lore]` summary · `> [!rules]` sidebar · `> [!secret]` DM only · `> [!planned]` not yet played · `> [!proposed]` suggestion to confirm · `> [!quote]` sample line · `> [!statblock]` stats
+`> [!read]` description · `> [!lore]` summary · `> [!rules]` sidebar · `> [!secret]` DM only · `> [!planned]` next session only · `> [!proposed]` suggestion to confirm · `> [!quote]` sample line · `> [!statblock]` stats
 
 ## Images
 

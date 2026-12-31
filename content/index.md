@@ -6,7 +6,7 @@ type: index
 > [!lore] The Tessaline campaign
 > About 80 years after the Breach, three strangers were caught up when a demon-backed cult attacked the Return, the Gyre Company's homecoming festival. Now they work for Captain Bastian Drake, and the powder that made the bombs came from inside the Gyre.
 
-**Pick up here:** [[prep/next-session|Next Session]] · [[sessions/session-4|Last time]]
+**Pick up here:** [[prep/next-session|Next Session]] · [[sessions/session-4|Last time]] · [[compass|The Compass]]
 
 ## Sessions
 
@@ -30,7 +30,11 @@ type: index
 
 **Drake's crew**
 
-{{list:people/crew}}
+{{list:people/crew canon}}
+
+**Drake's crew, still in the toybox**
+
+{{list:people/crew toybox}}
 
 **Everyone else**
 
@@ -59,7 +63,7 @@ type: index
 
 ## Browse by tag
 
-- [[tags/type|Type]] · [[tags/race|Race]] · [[tags/class|Class]] · [[tags/location|Location]] · [[tags/faction|Faction]] · [[tags/religion|Religion]] · [[tags/session|Session]] · [[tags/status|Canon, planned or toybox]]
+- [[tags/type|Type]] · [[tags/race|Race]] · [[tags/class|Class]] · [[tags/location|Location]] · [[tags/faction|Faction]] · [[tags/religion|Religion]] · [[tags/session|Session]] · [[tags/status|Canon, planned or toybox]] · [[tags/compass|Compass]]
 
 > [!rules] Canon, planned or toybox?
-> **Canon** has come up at the table. **Planned** has been decided or drafted, but the players haven't met it yet. A canon page can still hold planned sections, and those are marked. **Toybox** is loose material with no plan attached. **Proposed** is a suggestion nobody has settled.
+> **Canon** is true in the world, whether or not the players have seen it. Session tags show what has come up at the table. **Toybox** is possible: toys can contradict canon and each other. **Planned** is only the next session's prep. **Proposed** is a suggestion nobody has settled, and **draft** is canon still being worked on.

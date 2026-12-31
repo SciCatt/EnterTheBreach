@@ -2,7 +2,7 @@
 title: The Triton
 aliases: [the triton]
 type: npc
-status: planned
+status: toybox
 role: Third in command
 race: Triton
 class: Druid

@@ -2,7 +2,7 @@
 title: The Navigator
 aliases: [the navigator]
 type: npc
-status: planned
+status: canon
 role: Navigator
 race: Tiefling
 class: Artificer
@@ -18,10 +18,9 @@ faction: [Gyre Company, Outriders]
 
 - **In a fight:** not a fighter. She pours everything into support, hangs back, and slips out rather than getting caught in melee. Not a coward.
 - **Why a tiefling:** the crew is a band of misfits with far more non-humans than the human-dominated world around them. A tiefling contrasts with the demons the party just fought and challenges them to be accepting.
-- **Before her arc:** the party goes ashore with her at least once, and they should be good friends by the time it starts.
 
 > [!secret] The debt
-> An ancestor called on Levistus, the archdevil frozen in ice, to escape something. The price bound the whole line: when anyone calls on Levistus for escape and invokes the debt, the navigator must answer and get them out, whatever it takes. It comes due in the Penal Colony arc.
+> An ancestor called on Levistus, the archdevil frozen in ice, to escape something. The price bound the whole line: when anyone calls on Levistus for escape and invokes the debt, the navigator must answer and get them out, whatever it takes.
 
 ## The map
 
@@ -29,12 +28,12 @@ She charts every shore on one big map, and **the PCs name the places.** They say
 
 - **She never laughs at the names.** She just asks how it's spelled.
 - **Her one rule, from the first day:** she always asks if anyone lives there. If they do, she uses *their* name. The party learns it as a quirk of hers.
-- **The names spread:** maps are official, so the triton has to use them in reports, Central prints them on the charts, and the Vespers have to say them out loud.
-- It's the thing she and the party build together. If she's lost, it's unfinished, and they're the ones holding it.
+- **The names spread:** maps are official, so the fleet's reports have to use them, Central prints them on the charts, and the Vespers have to say them out loud.
+- It's the thing she and the party build together.
 
 ## Relationships
 
-- **Sereth:** new maps against her memory of the lost routes. *(Possible)*
+- **Sereth:** new maps against her memory of the lost routes.
 - **[[edric|Edric]]:** both have the Alert feat, on purpose.
 
 > [!proposed] A running argument

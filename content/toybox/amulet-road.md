@@ -1,7 +1,7 @@
 ---
 title: "Unused: The Amulet Road"
-type: prep
-status: planned
+type: arc
+status: toybox
 location: [Port Calder, Dunmere]
 ---
 

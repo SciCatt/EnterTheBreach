@@ -53,8 +53,7 @@ The **Outriders** are a branch under the same Grand Admiral, with a much shorter
 
 ## The Admiral of the Outriders
 
-> [!planned] Not yet met, and not yet named
-> The Admiral was like Drake when younger and has tried to become more even-keeled with age. They believe in the ranking, work to protect the Outriders' independence, and know more about Drake than they let on. They see the good and the potential in him, but his crew is a constant thorn in that independence. It comes to a head in the penal-colony arc, when the Admiral has to explain Drake's actions to the Grand Admiral.
+Not yet met, and not yet named. The Admiral was like Drake when younger and has tried to become more even-keeled with age. They believe in the ranking, work to protect the Outriders' independence, and know more about Drake than they let on. They see the good and the potential in him, but his crew is a constant thorn in that independence.
 
 ## Ideas to confirm
 

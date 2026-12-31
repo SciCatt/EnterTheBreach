@@ -2,7 +2,7 @@
 title: "Arc: The Penal Colony"
 aliases: [Penal Colony arc, penal-colony arc, the trial]
 type: arc
-status: planned
+status: toybox
 location: [Uncharted sea, Open sea]
 ---
 
@@ -22,7 +22,9 @@ location: [Uncharted sea, Open sea]
 ## Before it starts
 
 - Several stories come first, so the party knows and likes Sereth and her opposition carries weight.
-- The party has gone ashore with the navigator at least once, and they are good friends.
+- The party has gone ashore with the navigator at least once, and they are good friends. If she's lost, the map they built together is unfinished, and they're the ones holding it.
+- **Sereth goes on expeditions too,** as one of two crew members who do. The PCs should come to like and respect her for more than the comedy of the angry, strict first mate, and see who she is underneath, before the arc pits her against them.
+- **Drake looks larger than life,** so that when he looks small at the trial, the scale hits that much harder.
 
 ## The setup
 
@@ -45,7 +47,7 @@ location: [Uncharted sea, Open sea]
 
 ## Capture the flag
 
-- **The party and the navigator against the warrior company.** Winnable, but very hard.
+- **The party and the navigator against the warrior company,** which holds the right to the island. Winnable, but very hard.
 - **The opponents** are the same level but unoptimized. The difficulty comes from how well they coordinate.
 - **The warning:** end the session before the fight, and say out of character that this one is very losable, that coordination is the way through, that no PC will die, and that losing has real consequences.
 - **What they can't know:** the navigator pays if they lose.
@@ -67,7 +69,7 @@ location: [Uncharted sea, Open sea]
 
 ## The trial
 
-Whatever the outcome, the matter lands with the Admiral of the Outriders, and the captains are called to Central.
+Whatever the outcome, the matter lands with the Admiral of the Outriders, who has to explain Drake's actions to the Grand Admiral. It's where the threat to the Outriders' independence comes to a head. The captains are called to Central.
 
 - **The witness:** a crew member on loan from another company, who reports it.
 - **The charges:** wrongfully fighting another company, and interfering with how a local population governs itself.

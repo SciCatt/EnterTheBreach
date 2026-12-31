@@ -2,7 +2,7 @@
 title: "Arc: Redemption"
 aliases: [Redemption arc]
 type: arc
-status: planned
+status: toybox
 location: Open sea
 ---
 

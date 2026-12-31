@@ -2,7 +2,7 @@
 title: Other Lands
 aliases: [Ironroot Holds, Emberveld, Hoarfell, Shattered Marches, Copperdeep, Ostavar]
 type: place
-status: planned
+status: canon
 kind: Largely uncommitted
 ---
 

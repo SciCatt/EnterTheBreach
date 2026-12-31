@@ -2,7 +2,7 @@
 title: The Unnamed Isle
 aliases: [the Unnamed Isle, Oroveh]
 type: place
-status: planned
+status: toybox
 kind: Island
 location: Uncharted sea
 ---

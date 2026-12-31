@@ -2,7 +2,7 @@
 title: The Hired Muscle
 aliases: [the hired muscle]
 type: npc
-status: planned
+status: toybox
 role: Hired muscle
 class: Paladin
 build: Oath of Devotion Paladin 5, above party level

@@ -11,5 +11,5 @@ session: 3
 
 The Drowned Lantern's fiddler. Rae bested him in a bard-off in Session 3.
 
-> [!planned] Shantyman
+> [!proposed] Shantyman
 > He could sign on as the ship's musician after losing, as a rival or a friend for Rae.

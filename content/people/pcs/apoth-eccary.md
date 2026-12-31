@@ -32,7 +32,7 @@ session: [1, 2, 3, 4]
 - **Drake:** approached Apoth first with the job.
 - **Sereth:** Apoth liked her.
 - **Eli:** a cleric is who Eli would most want, and most fear, to confide in.
-- **Chaplain:** a believer aboard to set against the atheist cleric. *(Planned)*
+- **Chaplain:** a believer aboard to set against the atheist cleric.
 - **Dorrin Tull:** thoroughly rattled by him.
 
 ## Story so far
@@ -42,7 +42,7 @@ session: [1, 2, 3, 4]
 - **Session 3:** distrusted Croft with the party and skipped the council. Drake pitched the job to him first, and the party regrouped around him to hear it.
 - **Session 4:** slept in; Marykay couldn't wake him. At the requisitions office, he dutifully filled out the information request even after Rae had already beaten the bureaucracy.
 
-> [!planned] Hooks to try
+> [!proposed] Hooks to try
 > - A bureaucracy to master: permits, port papers, a foreign court's protocol.
 > - **Pay off the form.** His information request is answered weeks later, delivered to the ship by courier, with a real clue in it that the stolen documents left out.
 > - Where does his power come from, if not a god?

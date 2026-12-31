@@ -2,7 +2,7 @@
 title: The Council of Port Calder
 aliases: [Lucan Ashby, Cassia Wrenfield, Wrenfield, Ludo Marchbanks, Garran Holt, Horatio Pemberwick, council of five]
 type: faction
-status: planned
+status: toybox
 kind: City council
 location: Port Calder
 ---

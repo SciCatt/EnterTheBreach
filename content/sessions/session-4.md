@@ -43,10 +43,9 @@ The session ended as the party headed off to find Varne.
 
 ## Where things stand
 
-- **The trail:** find Varne. The fight at the shipyard is planned to follow.
+- **The trail:** find Varne.
 - **The requisitions office:** it is missing documents and covered in glitter. Someone may notice the swap.
 - **The amulet:** still in the party's hands, and still bleeding power.
 - **The cult:** still active, and still wants the amulet.
 
-> [!planned] Not reached
-> Pell, the charred barrels in the market, and the shipyard fight.
+**Not reached:** Pell, the charred barrels in the market.

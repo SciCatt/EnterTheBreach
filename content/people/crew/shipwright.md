@@ -2,7 +2,7 @@
 title: The Shipwright
 aliases: [the shipwright]
 type: npc
-status: planned
+status: toybox
 role: Shipwright
 faction: [Gyre Company, Outriders]
 ---

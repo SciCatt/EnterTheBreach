@@ -2,7 +2,7 @@
 title: The Barkeep
 aliases: [the barkeep]
 type: npc
-status: planned
+status: toybox
 role: Runs the fleet's tavern
 race: Half-elf
 gender: Female
@@ -21,9 +21,12 @@ faction: [Gyre Company, Outriders]
 
 ## Relationships
 
-- **Leo:** good friends. He hates the wasted alcohol, and she's too scary for him to seriously argue with.
+- **Leo:** close friends. Her bottle-throwing wastes alcohol, which chafes at his no-food-left-behind code, but she's too scary to seriously argue with. She may be the one holding him back when someone wastes a plate.
+- **Eli and Marykay:** she mothers both of them.
+- **Drake:** not immune to her thrown bottles.
 
 ## Still to decide
 
 - Name, look, voice, want, flaw, secret and backstory, including where she learned to throw like that.
 - Whether the gag can land on PCs.
+- Does she pour Leo's drinks, cut him off, or know about the starvation?

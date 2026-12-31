@@ -32,6 +32,11 @@ for (const rel of fs.readdirSync(src, { recursive: true })) {
   pages.push({ rel, file, id: rel.replace(/\.md$/, "").split(path.sep).join("/"), fm: parse(m[1]) ?? {}, body: m[2] })
 }
 
+const byId = (id) => pages.find((p) => p.id === id)
+const isToy = (p) => p?.fm.status === "toybox"
+// Core crew, and people and arcs in the toybox, must say something about the campaign's question (content/compass.md).
+const needsCompass = (p) => p.fm.type !== "index" && (path.posix.dirname(p.id) === "people/crew" || (isToy(p) && ["npc", "faction", "arc", "idea"].includes(p.fm.type)))
+
 // name -> page id. A name claimed by two pages is never linked automatically.
 const names = new Map()
 for (const p of pages) {
@@ -40,7 +45,8 @@ for (const p of pages) {
   if (p.fm.type === "index" || p.fm.autolink === false) continue
   if (!STATUSES.includes(p.fm.status)) warn(p.file, `Status should be canon, planned or toybox, not "${p.fm.status}".`)
   for (const n of new Set([p.fm.title, ...list(p.fm.aliases)].filter(Boolean).map(String))) {
-    if (names.has(n) && names.get(n) !== p.id) { warn(p.file, `"${n}" names two pages, so it is not linked automatically.`); names.set(n, null) }
+    if (names.has(n) && names.get(n) !== p.id && isToy(p) !== isToy(byId(names.get(n)))) { if (!isToy(p)) names.set(n, p.id) } // canon keeps the name
+    else if (names.has(n) && names.get(n) !== p.id) { warn(p.file, `"${n}" names two pages, so it is not linked automatically.`); names.set(n, null) }
     else if (!names.has(n)) names.set(n, p.id)
   }
 }
@@ -52,6 +58,7 @@ const SKIP = /(`[^`]*`|!?\[\[[^\]]*\]\]|!?\[[^\]]*\]\([^)]*\)|https?:\/\/\S+|<[^
 
 let total = 0
 function link(body, self, nolink = []) {
+  const canon = byId(self)?.fm.status === "canon" // canon never links to a toy by itself
   let seen = new Set(), fence = false
   return body.split("\n").map((line) => {
     if (/^\s*(>\s*)*(```|~~~)/.test(line)) { fence = !fence; return line }
@@ -65,19 +72,33 @@ function link(body, self, nolink = []) {
     }
     return line.split(SKIP).map((part, i) => i % 2 ? part : part.replace(nameRe, (n) => {
       const id = find(n)
-      if (nolink.includes(n) || id === self || seen.has(id)) return n
+      if (nolink.includes(n) || id === self || seen.has(id) || (canon && isToy(byId(id)))) return n
       seen.add(id); total++
       return `[[${id}${table ? "\\|" : "|"}${n}]]`
     })).join("").replace(/(\]\]\**)'(?=\p{L})/gu, "$1\u2019") // keep apostrophes curly after a link
   }).join("\n")
 }
 
-// {{list:folder}} becomes links to every page in that folder, sorted by title.
+// {{list:folder}} becomes links to every page in that folder, sorted by title. {{list:folder toybox}} keeps one status.
+// {{compass:linked}} and {{compass:missing}} list the pages that need a compass line, with or without one.
 function expand(body) {
-  return body.replace(/\{\{list:([^}]+)\}\}/g, (_, dir) => pages
-    .filter((p) => path.posix.dirname(p.id) === dir && p.fm.type !== "index")
+  const show = (ps, extra = () => "") => ps
     .sort((a, b) => String(a.fm.title).localeCompare(String(b.fm.title), "en", { numeric: true }))
-    .map((p) => `- [[${p.id}|${p.fm.title}]]`).join("\n"))
+    .map((p) => `- [[${p.id}|${p.fm.title}]]${extra(p)}`).join("\n") || "*Nothing yet.*"
+  return body
+    .replace(/\{\{list:([^}\s]+)(?:\s+(\w+))?\}\}/g, (_, dir, status) => show(pages.filter((p) =>
+      path.posix.dirname(p.id) === dir && p.fm.type !== "index" && (!status || p.fm.status === status))))
+    .replace(/\{\{compass:(linked|missing)\}\}/g, (_, want) => show(
+      pages.filter((p) => needsCompass(p) && !!p.fm.compass === (want === "linked")), (p) => p.fm.compass ? `: ${p.fm.compass}` : ""))
+}
+
+// Notes at the top of a page: toy, draft, and its line about the compass.
+function notes(p) {
+  let s = ""
+  if (isToy(p)) s += "> [!toy] Toybox\n> Possible, not canon. This can contradict canon and other toys.\n\n"
+  if (p.fm.draft) s += "> [!draft] Draft\n> Canon, but still being worked on.\n\n"
+  if (needsCompass(p)) s += p.fm.compass ? `> [!compass] [[compass|The Compass]]\n> ${p.fm.compass}\n\n` : "> [!unlinked] Not on the compass yet\n> Nothing here speaks to the campaign's question. See [[compass|the Compass]].\n\n"
+  return s
 }
 
 // ![[fleet-night.webp]] finds fleet-night in any image format. If it isn't uploaded yet, a short note shows instead.
@@ -117,14 +138,17 @@ for (const rel of others) {
   fs.copyFileSync(path.join(src, rel), path.join(out, rel))
 }
 for (const p of pages) {
+  if (p.fm.status === "canon") for (const w of p.body.matchAll(/\[\[([^\]|#\\]+)/g)) {
+    if (pages.some((q) => isToy(q) && (q.id === w[1] || q.id.endsWith("/" + w[1])))) warn(p.file, `Canon links to the toy "${w[1]}".`)
+  }
   const fm = { ...p.fm }
-  fm.tags = [...new Set([...list(fm.tags), ...(fm.type === "index" ? [] : TAGGED.flatMap((k) => list(fm[k]).map((v) => `${k}/${slug(v)}`)))])]
+  fm.tags = [...new Set([...list(fm.tags), ...(fm.type === "index" ? [] : TAGGED.flatMap((k) => list(fm[k]).map((v) => `${k}/${slug(v)}`))), ...(p.fm.draft ? ["status/draft"] : []), ...(needsCompass(p) ? [p.fm.compass ? "compass/linked" : "compass/missing"] : [])])]
   try {
     const d = execFileSync("git", ["log", "-1", "--format=%cI", "--", p.file], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim()
     if (d) fm.modified = d
   } catch {}
   const isIndex = fm.type === "index"
-  const body = (isIndex ? "" : infobox(p.fm)) + columns(link(images(expand(p.body), p.file), p.id, list(p.fm.nolink)))
+  const body = (isIndex ? "" : infobox(p.fm) + notes(p)) + columns(link(images(expand(p.body), p.file), p.id, list(p.fm.nolink)))
   const dest = path.join(out, p.rel)
   fs.mkdirSync(path.dirname(dest), { recursive: true })
   fs.writeFileSync(dest, `---\n${stringify(fm)}---\n\n${body}`)

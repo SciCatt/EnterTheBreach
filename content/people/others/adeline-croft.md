@@ -21,5 +21,5 @@ She reports upward and never sits on a problem.
 > [!secret] What she doesn't know
 > The party has the amulet.
 
-> [!planned] If they go back to her
+> [!proposed] If they go back to her
 > She may have bomb fragments, and perhaps one that never went off. Her price is the meeting they skipped, or at least a proper account.

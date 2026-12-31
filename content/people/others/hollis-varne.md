@@ -23,4 +23,3 @@ session: 4
 > - Missing two fingers, and kind to Eli.
 > - He may secretly be the Hollowed Deacon, leader of the cult's cell.
 > - He thinks the League must fall because the Return enriches the Heights while the Brine starves. He bombed the bazaar knowing it was wrong.
-> - He answers to someone higher in the Gyre. A letter in his office says so.

@@ -1,7 +1,7 @@
 ---
 title: Central
 type: place
-status: planned
+status: canon
 kind: Port at sea
 location: Open sea
 faction: [Gyre Company, Outriders]

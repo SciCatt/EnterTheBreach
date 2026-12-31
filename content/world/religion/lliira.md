@@ -20,5 +20,3 @@ session: 2
 
 > [!proposed] Why the cult attacked the Return
 > Wrecking one of the last great festivals spreads despair and starves her of joy.
-
-Her name is borrowed from the Forgotten Realms. Rename her if the world should stay fully original.

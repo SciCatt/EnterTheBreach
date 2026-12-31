@@ -15,7 +15,7 @@ session: 4
 | --- | --- | --- | --- | --- |
 | 4 | — | The Vespers | — | Antagonistic to Drake's company |
 | 18 | — | Unnamed | Bastian Drake | Nine ships in the current draft. Flagship *Brazen Gale* |
-| — | — | Unnamed (the warrior company) | — | Good-natured, loves a fight. Holds the right to the penal-colony island |
+| — | — | Unnamed (the warrior company) | — | Good-natured, loves a fight. |
 | — | — | The Ironwake | — | The company of Varne, Dorrin Tull and Pell. Went north; its powder made the bazaar bombs |
 | — | — | The Lanternfall | — | Requisitions officer Brannoc Hale. Didn't go north |
 | — | — | The Greyhallow *(draft name)* | — | Requisitions officer Sister Imre Calloway. Didn't go north |

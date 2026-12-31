@@ -41,15 +41,12 @@ session: 4
 - **Drake:** hauls him out of rooms. He lets her.
 - **Eli Fennick:** she suspects his curse. "Touch the boy" is about him.
 - **Marykay Nashly:** two people who read others and don't trust what they see.
-- **The navigator:** new maps against her memory of the lost routes. *(Planned)*
-- **[[edric|Edric]], the lookout:** the other elf aboard, with a possible long history. *(Planned)*
+- **The navigator:** new maps against her memory of the lost routes.
+- **[[edric|Edric]], the lookout:** the other elf aboard, with a possible long history.
 
 ## With the party
 
 - **Session 4:** stormed into the Drowned Lantern in a rage, tore into Drake for not acting like a captain, and physically dragged him off. All three PCs liked her.
-
-> [!planned] Where she goes next
-> Sereth is one of the two crew members who go on expeditions with the party before the penal-colony arc. The PCs should come to like and respect her for more than the comedy of the angry, strict first mate, and see who she is underneath, before the arc pits her against them.
 
 ## At the table
 
