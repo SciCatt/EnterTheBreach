@@ -3,6 +3,8 @@ title: "Arc: The Penal Colony"
 aliases: [Penal Colony arc, penal-colony arc, the trial]
 type: arc
 status: toybox
+contradicts:
+  vespers-captain: Here the Vespers are in the right because they don't care. Their captain now cares a great deal, and knows he is doing wrong.
 location: [Uncharted sea, Open sea]
 ---
 

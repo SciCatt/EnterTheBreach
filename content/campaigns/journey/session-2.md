@@ -17,7 +17,7 @@ session: 2
 The amulet pulsed on the ground. When it was touched, a ring of black expanded and swallowed the area, and each PC received a story.
 
 - **Rae:** an alternate present where the Gyre Company never returns and a lone sailor reports the whole fleet sunk.
-- **Marykay:** the amulet's owner being hunted, picked up by the Gyre, and stowing away to Port Calder.
+- **Marykay:** someone carrying the amulet, hunted, picked up by the Gyre, stowing away to Port Calder, and killed at the shore.
 - **Apoth:** the future death of Lliira, devoured by Lynkhab.
 
 ## The gray world

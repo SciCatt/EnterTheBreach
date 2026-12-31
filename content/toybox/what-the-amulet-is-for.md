@@ -2,6 +2,9 @@
 title: What the Amulet Is For
 type: idea
 status: toybox
+contradicts:
+  vespers-captain: Here the cult poisons the amulet. In canon, the captain of the Vespers does.
+  lost-island: Here the carrier was a mummer of Lliira's order. In canon, it was one of the people of the Lost Island.
 ---
 
 > [!lore] In brief

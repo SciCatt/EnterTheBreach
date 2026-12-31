@@ -14,6 +14,7 @@ session: [1, 2, 3, 4]
 
 > [!secret] What they are after
 > - **At the Return:** wreck the festival to create despair, and seize the amulet.
+> - **Behind the attack:** it was meant to finish the plan of the captain of the Vespers. How he and the cult are connected isn't decided.
 > - **The hunter:** they directed the banderhobb that stalked the party in the gray market. If they made one, they can make another.
 > - **The powder:** someone inside the Gyre Company got it to them.
 
